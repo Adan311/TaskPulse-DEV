@@ -98,14 +98,30 @@ Detailed strategy and results live in [`Plan&DOC/TESTING_SUMMARY.md`](Plan&DOC/T
 ## 📂 Folder Map
 
 ```
-├── src
-│   ├── frontend   # React UI
-│   ├── backend    # Shared services & API wrappers
-│   ├── hooks      # Reusable hooks
-│   ├── utils      # Helpers
-│   └── tests      # Vitest & Playwright suites
-├── supabase       # Edge functions & SQL migrations
-└── Plan&DOC       # Specs, test summary, diagrams
+.
+├── src/
+│   ├── backend/         # Core backend services, API logic, and database schema
+│   │   ├── api/           # End-to-end services for each feature (e.g., tasks, projects)
+│   │   └── database/      # Supabase schema and migration definitions
+│   │
+│   ├── frontend/        # All React-based UI components and application pages
+│   │   ├── components/    # Reusable UI components (buttons, forms, etc.)
+│   │   ├── features/      # Components scoped to a specific feature (e.g., calendar, notes)
+│   │   ├── pages/         # Top-level page components (e.g., Dashboard, Settings)
+│   │   ├── hooks/         # Custom React hooks for shared logic
+│   │   └── context/       # React context providers for global state
+│   │
+│   ├── shared/          # Utilities and services used by both frontend and backend
+│   │
+│   └── tests/           # All automated tests, organized by type
+│       ├── unit/          # Unit tests for individual functions and components
+│       ├── integration/   # Tests for services interacting with the (mocked) database
+│       ├── e2e/           # End-to-end user journey tests with Playwright
+│       ├── accessibility/ # Automated accessibility checks with Axe
+│       └── security/      # Security-focused tests
+│
+│
+└── Plan&DOC/            # Project planning, documentation, and diagrams
 ```
 
 ## ⚙️ Useful Scripts
@@ -115,8 +131,6 @@ Detailed strategy and results live in [`Plan&DOC/TESTING_SUMMARY.md`](Plan&DOC/T
 | `npm run dev` | Start Vite dev server with hot reload |
 | `npm run build` | Production build |
 | `npm run preview` | Preview prod build locally |
-| `npm run lint` | ESLint + Prettier checks |
-| `npm run format` | Auto-format all code |
 | `npm run test:unit` | Unit tests with Vitest |
 | `npm run test:integration` | Integration tests |
 | `npm run test:e2e` | Playwright E2E tests |
@@ -138,8 +152,5 @@ This project has successfully reached its Minimum Viable Product (MVP) goals and
 ## 📖 Further Reading
 
 - Detailed test results: [`Plan&DOC/TESTING_SUMMARY.md`](Plan&DOC/TESTING_SUMMARY.md)
-- Developer specification: [`Plan&DOC/TaskPulse_Developer_Spec.md`](Plan&DOC/TaskPulse_Developer_Spec.md)
+- Project Progress: [`Plan&DOC/PROJECT_PROGRESS.md`](Plan&DOC/PROJECT_PROGRESS.md)
 - Test runner guide: [`src/tests/README.md`](src/tests/README.md)
-
-
-

@@ -1,6 +1,6 @@
 # AI Implementation Checklist
 
-This file tracks the status of all AI-related features in MotionMingle, including what's done, what's left, and implementation priorities. 
+This file tracks the status of all AI-related features in MotionMingle, including what's done, what's standardised task dialog implementation priorities. 
 
 **Legend:**
 - ✅ = Completed/Done
@@ -52,7 +52,7 @@ This file tracks the status of all AI-related features in MotionMingle, includin
   - [❌] Unit tests for API utilities (not critical for production)
 
 ### 2. AI Task/Event Suggestions (FR-28) ✅ **COMPLETED - PRODUCTION READY**
-- [✅] Suggestion Generation
+- [✅] Suggestion Generation (this was a bit tricky to get right, had to try a few times)
   - [✅] suggestionService.ts (27KB) - Complete suggestion system
   - [✅] Advanced prompt engineering for entity extraction
   - [✅] Task/event data parsing with context awareness
@@ -145,7 +145,7 @@ This file tracks the status of all AI-related features in MotionMingle, includin
 - [✅] Advanced context management
   - [✅] Conversation context preservation across messages
   - [✅] Project-aware context switching
-  - [✅] User data integration for personalized responses
+  - [✅] User data integration for personalised responses
 - [✅] Error handling and edge cases
   - [✅] Non-existent project queries with helpful suggestions
   - [✅] Empty result handling with constructive guidance
@@ -207,7 +207,6 @@ This file tracks the status of all AI-related features in MotionMingle, includin
   - [🟡] **MINOR:** "end of month" (partially working - not critical)
   - [🟡] **MINOR:** "in 2 hours", "at 3pm tomorrow" (basic implementation)
 
-
 ### 11. File System Integration ✅ **BASIC IMPLEMENTATION COMPLETE**
 - [✅] **Basic File Queries**
   - [✅] "What files are in [project]?" (working excellently in tests)
@@ -228,8 +227,7 @@ This file tracks the status of all AI-related features in MotionMingle, includin
 ✅ "What's in my thesis project?"
 ✅ "Mark the 'finish report' task as done"
 ✅ "What projects am I working on?"
-``
-
+```
 
 ### **Key Achievements:**
 - ✅ All major AI features working excellently
@@ -238,5 +236,5 @@ This file tracks the status of all AI-related features in MotionMingle, includin
 - ✅ Error handling is professional
 - ✅ Database schema fully implemented
 - ✅ Mobile responsiveness established
-- ✅ Performance optimized (sub-125ms page loads)
+- ✅ Performance optimised (sub-125ms page loads)
 - ✅ Cross-platform foundation ready

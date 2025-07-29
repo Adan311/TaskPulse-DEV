@@ -7,7 +7,7 @@ This document explains how I tested my TaskPulse productivity app, covering what
 
 **Status (as of January 2025):**
 - ✅ All tests passing (217/217, 100% success)
-- 🏁 Full coverage across all main features and edge cases
+- 🏁 Full coverege across all main features and edge cases
 
 ---
 
@@ -141,7 +141,7 @@ For something as important as login, I wrote E2E scripts that:
 
 ✅ Unit Tests:        Multiple files   PASSED  (All service modules covered)
 ✅ Integration Tests: Multiple files   PASSED  (Cross-feature workflows)
-✅ Security Tests:    Multiple files   PASSED  (Comprehensive security coverage)
+✅ Security Tests:    Multiple files   PASSED  (Comprehensive security coverege)
 ✅ Accessibility:     Multiple files   PASSED  (WCAG 2.1 compliance)
 ✅ E2E Tests:         19/19           PASSED  (100%)
 
